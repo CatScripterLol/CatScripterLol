@@ -20,7 +20,6 @@ I build projects, experiment with code, and share public work with the developer
 - I create projects for the Roblox and developer communities.
 - I work with **Roblox Luau, Python, JavaScript, HTML, and CSS**.
 - I enjoy building tools, fixing bugs, and learning new technologies.
-- I share selected projects publicly on GitHub.
 
 ## Tech stack
 
@@ -31,20 +30,12 @@ I build projects, experiment with code, and share public work with the developer
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Public projects
-
-Only public repositories are listed here.
+## Projects
 
 | Repository | Description |
 | --- | --- |
 | [OpenSource](https://github.com/CatScripterLol/OpenSource) | Public open-source work and experiments. |
-| [UGC_Script](https://github.com/CatScripterLol/UGC_Script) | Roblox-related scripting project. |
 | [Universal](https://github.com/CatScripterLol/Universal) | Public scripting project. |
-| [BBCWonderChase](https://github.com/CatScripterLol/BBCWonderChase) | Public project repository. |
-| [NormalGames](https://github.com/CatScripterLol/NormalGames) | Public game-related project. |
-| [Deobfuscated_scripts](https://github.com/CatScripterLol/Deobfuscated_scripts) | Public script collection. |
-| [Main](https://github.com/CatScripterLol/Main) | Public repository. |
-| [mmv](https://github.com/CatScripterLol/mmv) | Public repository. |
 
 ## GitHub stats
 
