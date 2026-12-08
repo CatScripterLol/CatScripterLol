@@ -11,6 +11,8 @@ I build projects, experiment with code, and share public work with the developer
 [![Discord](https://img.shields.io/badge/Discord-Cat%20Hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/U4uC6zBTUn)
 [![GitHub](https://img.shields.io/badge/GitHub-CatScripterLol-181717?style=for-the-badge&logo=github)](https://github.com/CatScripterLol)
 
+![Profile views](https://komarev.com/ghpvc/?username=CatScripterLol&label=Profile%20views&style=flat-square&color=6f42c1)
+
 </div>
 
 ---
